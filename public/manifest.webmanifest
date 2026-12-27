@@ -1,0 +1,13 @@
+{
+  "name": "SymbolLint — LaTeX Mathematical Notation, Acronym & Ref Ledger",
+  "short_name": "SymbolLint",
+  "description": "Non-AI browser-local & CLI LaTeX math symbol ledger, vector/subscript style clash detector, acronym lifecycle auditor, cross-ref checker & nomenclature exporter.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120B24",
+  "theme_color": "#6D28D9",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
